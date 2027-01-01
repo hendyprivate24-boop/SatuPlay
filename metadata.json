@@ -1,0 +1,6 @@
+{
+  "name": "SatuPlay",
+  "description": "Launcher Windows 10 untuk menyatukan semua game PC dari Steam, Epic Games, GOG, Xbox, Riot, dan lainnya di satu tempat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
